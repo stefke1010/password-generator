@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #1e1e1e;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.result-box {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.result-box input {
+  flex: 1;
+  padding: 12px;
+  background-color: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 6px;
+  color: #4ade80;
+  font-size: 1rem;
+  font-family: monospace;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+#copy-btn {
+  background-color: #3a3a3a;
+  color: #ffffff;
+  padding: 0 15px;
+}
+
+#copy-btn:hover {
+  background-color: #4a4a4a;
+}
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.setting {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4ade80;
+  cursor: pointer;
+}
+
+input[type="range"] {
+  accent-color: #4ade80;
+  cursor: pointer;
+}
+
+.btn-generate {
+  width: 100%;
+  padding: 14px;
+  background-color: #4ade80;
+  color: #121212;
+  font-size: 1rem;
+}
+
+.btn-generate:hover {
+  background-color: #22c55e;
+}
