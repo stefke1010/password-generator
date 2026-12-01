@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generator lozinki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Generator lozinki</h2>
+    
+    <div class="result-box">
+      <input type="text" id="password-display" readonly placeholder="Tvoja lozinka...">
+      <button id="copy-btn">Kopiraj</button>
+    </div>
+
+    <div class="settings">
+      <div class="setting">
+        <label for="length">Dužina lozinke: <span id="length-val">12</span></label>
+        <input type="range" id="length" min="4" max="32" value="12">
+      </div>
+      <div class="setting">
+        <label for="uppercase">Velika slova (A-Z)</label>
+        <input type="checkbox" id="uppercase" checked>
+      </div>
+      <div class="setting">
+        <label for="lowercase">Mala slova (a-z)</label>
+        <input type="checkbox" id="lowercase" checked>
+      </div>
+      <div class="setting">
+        <label for="numbers">Brojevi (0-9)</label>
+        <input type="checkbox" id="numbers" checked>
+      </div>
+      <div class="setting">
+        <label for="symbols">Simboli (!@#$)</label>
+        <input type="checkbox" id="symbols" checked>
+      </div>
+    </div>
+
+    <button id="generate-btn" class="btn-generate">Generiši lozinku</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
